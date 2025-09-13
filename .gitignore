@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# data
+data/*.csv
+
+# env
+.venv/
+.env
